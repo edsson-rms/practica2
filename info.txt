@@ -1,1 +1,3 @@
 Este archivo demuestra el flujo Git local ↔ GitHub
+se modifica el archivo info.txt agregando lineas
+dentro del archivo en el navegador
